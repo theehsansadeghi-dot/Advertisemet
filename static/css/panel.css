@@ -1,0 +1,60 @@
+.edit{   
+    margin-top: 5%;
+}
+
+.edit form .user{
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+.edit form .user .label{
+    color: white;
+    font-size: 18px;
+}
+.edit form .user .input{
+    width: 200px;
+    height: 30px;
+    border-radius: 8px;
+    margin-bottom: 13px;
+    margin-top: 13px;
+}
+
+.edit form .user .file-image{
+    width: 200px;
+    height: 30px;
+    border-radius: 8px;
+    margin-bottom: 13px;
+    margin-top: 13px;
+}
+.edit form .user button{
+    width: 100px;
+    border-radius: 6px;
+    height: 30px;
+    font-size: 13px;
+    background-color: #2D3436;
+    color: white;
+    transition: all ease 0.3s;
+}
+.edit form .user button:hover{
+    background-color: white;
+    color: #2D3436;
+}
+.edit{
+    display: flex;
+    justify-content: space-evenly;
+}
+.edit .profile-user img{
+    border-radius: 20px;
+    width: 200px;
+    height: 200px;
+}
+.edit hr{
+    width: 250px;
+}
+.edit p{
+    text-align: center;
+}
+.edit p a{
+    color: aliceblue;
+    text-decoration: none;
+}

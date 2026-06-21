@@ -1,0 +1,128 @@
+.contact{
+    box-shadow: 3px 5px 50px white;
+    box-sizing: border-box;
+    margin-top: 20%;
+    margin-right: 14%;  
+    display: flex;
+    justify-content: space-evenly;
+    height: 300px;
+    width: 70%;
+    border-radius: 8px;
+}
+
+.contact .adress{
+    margin-top: 5px;
+    margin-right: 3%;
+}
+.contact .adress h2{
+    color: #F4F7F6;
+}
+.contact .adress h3{
+     white-space: nowrap;
+    color: #F4F7F6;
+}
+.contact .adress h4{
+     white-space: nowrap;
+    color: #F4F7F6;
+}
+.contact .adress h5{
+     white-space: nowrap;
+    color: #F4F7F6;
+}
+.contact .form{
+    margin-right: 80px;
+}
+.contact .form form h3{
+    margin-right: 38%;
+        color: #F4F7F6;
+        font-size: large;
+}
+.contact .form form  label{
+    font-size: 17px;
+    color: #F4F7F6;
+}
+.contact .form form .label{
+    margin-right: 15px;
+    font-size: 17px;
+    color: #F4F7F6;
+}
+ .contact .form form  .input{
+    border-radius: 6px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-right: 52px;
+    
+}
+
+ .contact .form form  .label{
+    font-size: 17px;
+    color: #F4F7F6;
+}
+.contact .form form .text{
+    border-radius: 6px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: -6px;
+    margin-top: 60px;
+    margin-right: 130px;
+    width: 40%;
+    height: 80px;
+}  
+
+.contact .form form button{
+    margin-right: 80%;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 6px;
+    color: #F4F7F6;
+    background-color: #2D3436;
+    transition: all ease-out 0.5s;
+}
+
+.contact .form form button:hover{
+    color: #2D3436;
+    background-color: #F4F7F6;
+}
+.comments-container{
+    margin-top: 5%;
+    width: 70%;
+    margin-right: 14%;
+    border-radius: 7px;
+    box-shadow: 3px 5px 50px black;
+    box-sizing: border-box;
+    padding-bottom: 10px;
+}
+.comments-container .user-comment{
+    display: flex;
+    margin-right: 2%;
+}
+.comments-container .user-comment img{
+    border-radius: 80px;
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+}
+.comments-container .user-comment h2{
+    font-size: 16px;
+    color: #F4F7F6;
+    margin-top: 30px;
+    margin-right: 20px;
+    font-weight: 300;
+}
+
+.comments-container .user-comment h3{
+    font-size: 16px;
+    color: #F4F7F6;
+    margin-top: 30px;
+    margin-right: 20px;
+}
+
+.comments-container p{
+    margin-right: 65px;
+    font-size: 16px;
+    color: #F4F7F6;
+}

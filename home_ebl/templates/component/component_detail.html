@@ -1,0 +1,9 @@
+    <div class = "display">
+        <div class ="filter">
+            <form action="{% url "home_page" %}" method = "GET" >
+            <i class = "bx bx-search"></i>
+            <input name = "q" value = "{{request.GET.q}}" type="search">
+            </form>
+        </div>
+
+    </div>

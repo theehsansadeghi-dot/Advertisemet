@@ -1,0 +1,25 @@
+{% extends "shrade/base.html" %}
+
+{% block title %}
+تغییر رمز عبور
+{% endblock  %}
+
+{% block contect %}
+    <div class = "edit">
+
+        <form action="" method = "post" enctype="multipart/form-data">
+            {% csrf_token %}
+            
+            <div class = "user">
+                {% for form in forms %}
+                <label class = "label" for="">{{form.label_tag}}</label>
+                {{form}}
+                {% endfor %}
+                <button class = "submit">تایید</button>
+            </div>
+        
+                    <hr>
+        <p><a href="{% url "user" %}">اطلاعات شخصی</a></p>
+        </form>
+    </div>
+{% endblock  %} 

@@ -1,0 +1,155 @@
+.filter {
+  position: relative; /* برای موقعیت‌دهی آیکون نسبت به این div */
+  display: inline-block; /* یا block بسته به نیاز شما */
+}
+
+.filter form input[type="search"] {
+  width: 500px; /* یا هر عرض دلخواه */
+  padding: 10px 40px 10px 15px; /* 10px از بالا/پایین، 40px از راست (برای آیکون)، 15px از چپ */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* مهم: padding و border را در عرض کلی محاسبه می‌کند */
+}
+
+.filter form .bx-search {
+   position: absolute; /*موقعیت‌دهی مطلق نسبت به .filter */
+  right: 10px; /* فاصله آیکون از سمت راست */
+  top: 50%; /* قرار گرفتن در وسط عمودی */
+  transform: translateY(-50%); /* تنظیم دقیق وسط عمودی */
+  font-size: 18px; /* اندازه آیکون */
+  color: #000; /* رنگ آیکون */
+  pointer-events: none; /* برای اینکه آیکون روی کلیک کلید ورودی مزاحمت ایجاد نکند */
+}
+.display{
+    display: flex;
+    justify-content: space-around;
+}
+.display .filter-place{
+  margin-top: 20px;
+  
+}
+.display .filter-place label{
+  color: #F4F7F6;
+}
+.display .filter-place select{
+  padding-left: 30px;
+  font-size: 15px;
+  color: #2D3436;
+  border-radius: 5px;
+  padding-bottom: 6px;
+  padding-top: 6px;
+}
+.display .filter-place .thing{
+  margin-right: 23px;
+}
+
+section{
+  margin-top: 15%;
+}
+section .container-product{
+  display: grid;
+  grid-template-columns: repeat(4 , 1fr);
+  gap: 30px;
+}
+section .container-product .item-product{
+  box-shadow: 1px 3px 26.5px white;
+  border-radius: 12px;
+  height: 350px;
+  width: 300px;
+}
+section .container-product .item-product img{
+  margin-right: 36px;
+  margin-top: 15px;
+  width: 230px;
+  border-radius: 7px;
+  height: 220px
+}
+section .container-product .item-product h1{
+  font-size: 21px;
+  text-align: center;
+  color: white;
+}
+section .container-product .item-product .flex {
+  display: flex;
+  justify-content: space-around;
+}
+section .container-product .item-product h3{
+  color: white;
+  margin-top: 13px;
+}
+section .container-product .item-product a{
+  text-decoration: none;
+  font-size: 15px;
+  color: white;
+  margin-top: 10px;
+}
+.container-form{
+  margin-top: 10%;
+  margin-right: 29%;
+  box-shadow: 1px 3px 26.5px white;
+  width: 570px;
+  height: 280px;
+  border-radius: 8px;
+}
+.container-form form .user{
+  padding-top: 38px;
+  padding-right: 10px;
+  display: grid;
+  gap: 3px;
+}
+.container-form form .user label{
+  font-size: 16px;
+  color: wheat;
+  margin-right: 10px;
+}
+.container-form form .user .input{
+  color: #000;
+  border-radius: 7px;
+  width: 170px;
+  height: 20px;
+  margin-right: 6px;
+}
+.container-form form .file-image{
+  margin-right: 41.5%;
+  margin-top: 42px;
+  border-radius: 13px;
+}
+.container-form form div button{
+  width: 80px;
+  height: 30px;
+  margin-right: 80%;
+  border-radius: 8px;
+  transition: all ease 0.4s;
+  margin-top: -30px;
+  color: #2D3436;
+}
+.container-form form button:hover{
+  background-color: #2D3436;
+  color: #F4F7F6;
+}
+.page-product ul{
+  display: flex;
+  list-style-type: none;
+  margin-right: 37%;
+  margin-top: 10%;
+  padding-top: 5px;
+}
+.page-product ul li{
+  margin-right: 20px;
+  font-size: 20px;
+  box-shadow: 1px 3px 26.5px white;
+  width: 70px;
+  border-radius: 8px;
+  text-align: center;
+  height: 30px;
+   padding-top: 7px;
+  transition: all ease 0.6s;
+}
+.page-product ul li a{
+  color: white;
+  text-decoration: none;
+  transition: all ease 0.3s;
+}
+.page-product ul li:hover{
+  background:linear-gradient(#2D3436 , #F4F7F6);
+}

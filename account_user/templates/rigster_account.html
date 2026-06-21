@@ -1,0 +1,44 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static "css/rigster.css" %}">
+    <title>ثبت نام</title>
+</head>
+<body>
+    <div class = "container_user">
+        <form action="" method = "post">
+            {% csrf_token %}
+            <h3>ثبت نام</h3>
+            <hr>
+    {% if rigster_form.non_field_errors %}
+        <div style="color: red; margin-bottom: 10px;">
+            {% for error in rigster_form.non_field_errors %}
+                <p>{{ error }}</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    {% for field in rigster_form %}
+    <div class="user">
+        {{ field.label_tag }}
+        {{ field }}
+        
+        <!-- نمایش خطاهای مربوط به هر فیلد -->
+        {% if field.errors %}
+            <div style="color: red; font-size: 0.8em;">
+                {{ field.errors|striptags }}
+            </div>
+        {% endif %}
+    </div>
+    {% endfor %}
+            <button class = "submit">
+                ثبت نام
+            </button>
+        </form>
+    </div>
+</body>
+</html>

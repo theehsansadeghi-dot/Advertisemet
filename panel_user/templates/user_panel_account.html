@@ -1,0 +1,31 @@
+{% extends "shrade/base.html" %}
+
+{% block title %}
+صفحه شخصی
+{% endblock  %}
+
+{% block contect %}
+    <div class = "edit">
+
+        <div class = "profile-user">
+            {% if profile.image %}
+            <img src="{{profile.image.url}}" alt="">
+            {% endif %}
+        </div>
+
+        <form action="" method = "post" enctype="multipart/form-data">
+            {% csrf_token %}
+            
+            <div class = "user">
+                {% for form in forms %}
+                <label class = "label" for="">{{form.label_tag}}</label>
+                {{form}}
+                {% endfor %}
+                <button class = "submit">تایید</button>
+            </div>
+        
+                    <hr>
+        <p><a href="{% url "pass_change" %}">تغییر رمز عبور?</a></p>
+        </form>
+    </div>
+{% endblock  %}

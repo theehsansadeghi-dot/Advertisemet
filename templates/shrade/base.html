@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir = "rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% include "shrade/link.html" %}
+    {% block link %}{% endblock  %}
+    <title>{% block title %}{% endblock  %}</title>
+</head>
+<body>
+
+    <header>
+        <div class = "container-header">
+            <h2>اگهی EBL</h2>
+            <div class = "item-header">
+                <ul>
+                    <li><a href="{% url "home_page" %}">خانه</a></li>
+                    <li><a href="{% url "contact_us" %}">نظرات</a></li>
+                </ul>
+            </div>
+                {% block log %}
+                <ul class = "user">
+                    {% if request.user.is_authenticated %}
+                    <li><a href="{% url "user" %}">پنل شخصی</a></li>
+                    <li><a href="{% url "logout_form" %}">خروج</a></li>
+                    {% else %}
+                    <li><a href="{% url "login_form" %}">حساب کاربری</a></li>
+                    <li><a href="{% url "rigster_form" %}">ثبت نام</a></li>
+                    {% endif %}
+                </ul>
+                {% endblock  %}
+        </div>
+    </header>
+
+
+    {% block contect %}
+    
+    {% endblock  %}
+</body>
+</html>

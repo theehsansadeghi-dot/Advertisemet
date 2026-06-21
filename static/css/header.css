@@ -1,0 +1,76 @@
+body{
+    background-color: #2D3436;
+}
+.container-header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #F4F7F6;
+    border-radius: 6px;
+}
+
+.container-header h2{
+    font-size: 20px;
+    margin-top: 13px;
+    color: #2D3436;
+}
+
+.container-header .item-header ul{
+    display: flex;
+    list-style-type: none;
+    margin-right: 60px;
+}
+.container-header .item-header ul li{
+    margin-left: 15px;
+}
+.container-header .item-header ul li a{
+    text-decoration: none;
+    color: #2D3436;
+}
+.container-header .item-header ul li::after{
+    content: '';
+    width: 0%;
+    background-color: #E74C3C;
+    height: 3px;
+    display: block;
+    transition: all ease 0.4s;
+}
+.container-header .item-header ul li:hover::after{
+    width: 90%;
+}
+.container-header .user{
+    list-style-type: none;
+    display: flex;
+}
+.container-header .user li{
+    margin-left: 15px;
+
+}
+.container-header .user li a{
+    text-decoration: none;
+    color: #2D3436;
+}
+.container-header .user li::after{
+        content: '';
+    width: 0%;
+    background-color: #E74C3C;
+    height: 3px;
+    display: block;
+    transition: all ease 0.5s;
+}
+.container-header .user li:hover::after{
+    width: 90%;
+}
+.filter {
+    margin-top: 10px;
+}
+.filter input{
+    border-radius: 15px;
+    border: 2px solid #2D3436; 
+    width: 47%;  
+    height: 40px;
+    background-color: #F4F7F6;
+    font-size: 13px;
+}
+
+
+

@@ -1,0 +1,12 @@
+{% load static %}
+{% load jalali_tags %}
+{% for comment in comments %}
+    <div class = "comments-container">
+        <div class = "user-comment">
+            <img src="{% static "images/img2.jpg" %}" alt="">
+            <h2>{{comment.username}}</h2>
+            <h3>{{comment.created_at|date:"H:i"}}</h3>
+        </div>
+        <p>{{comment.nazar}}</p>
+    </div>
+{% endfor %}

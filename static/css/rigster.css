@@ -1,0 +1,59 @@
+body{
+    background-color: #2D3436;
+}
+
+.container_user{
+    box-shadow: 3px 5px 50px white;
+    box-sizing: border-box;
+    width: 30%;
+    height: 350px;
+    border-radius: 10px;
+    margin-left: 34%;
+    margin-top: 18%;
+    position: relative;
+}
+
+.container_user form h3{
+    color: #F4F7F6;
+    text-align: center;
+    font-size: x-large;
+    padding-top: 15px;
+}
+.container_user form hr{
+    width: 70%;
+    margin-bottom: 20px;
+}
+
+.container_user form .user {
+    display: flex;           /* فعال کردن فلکس‌باکس */
+    flex-direction: column;  /* چیدن لیبل و اینپوت زیر هم */
+    margin-bottom: 15px;
+    padding-left: 10%;        /* ایجاد فاصله از چپ برای زیبایی */
+    padding-right: 10%;       /* ایجاد فاصله از راست برای زیبایی */
+}
+
+.container_user form .user label {
+    color: #F4F7F6;
+    font-size: 15px;
+    margin-bottom: 8px;      /* فاصله بین لیبل و اینپوت */
+    text-align: right;       /* تراز کردن متن لیبل به راست (برای فارسی) */
+}
+.container_user form .user input{
+    width: 300px;
+    margin-left: 18px;
+    border-radius: 5px;
+    height: 20px;
+}
+.container_user form button{
+    margin-left: 15px;
+    height: 30px;
+    width: 79px;
+    border-radius: 6px;
+    transition: all ease-out 0.3s;
+    background-color: #F4F7F6;
+    color: #2D3436;
+}
+.container_user form button:hover{
+    background-color: #2D3436;
+    color: white;
+}
