@@ -1,0 +1,20 @@
+{% extends "shrade/base.html" %}
+{% load static %}
+
+{% block title %}
+جزییات
+{% endblock  %}
+
+{% block contect %}
+<section>
+    <div class = "container-detail">
+        <div class = "product-itme">
+            <h1>{{product.title}}</h1>
+            <h3>قیمت : {{product.price}}</h3>
+            <h3>شماره تلفن:{{product.phone_number}}</h3>
+            <p style = " width: 445px;">{{product.text_description}}</p>
+        </div> 
+        <img src="{{product.image.url}}" alt="">
+    </div>
+</section>
+{% endblock  %}

@@ -86,9 +86,9 @@ section .container-product .item-product a{
 .container-form{
   margin-top: 10%;
   margin-right: 29%;
-  box-shadow: 1px 3px 26.5px white;
-  width: 570px;
-  height: 280px;
+
+  width: 770px;
+  height: 420px;
   border-radius: 8px;
 }
 .container-form form .user{

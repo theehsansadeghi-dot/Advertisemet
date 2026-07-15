@@ -1,0 +1,35 @@
+{% extends "shrade/base.html" %}
+
+{% block title %}
+گذاشتن اگهی
+{% endblock  %}
+
+{% block contect %}
+    {% if request.user.is_authenticated %}
+        <div class = "container-form">
+        <form action="{% url "home_page" %}" method = "post" enctype = "multipart/form-data">
+            {% csrf_token %}
+    {% for field in forms %}
+        <div class="user">
+            <label>{{ field.label }}</label>
+            {# اینجا باید خود فیلد را رندر کنید تا widgetها اعمال شوند #}
+            {{ field }}
+            
+            {# نمایش پیام خطا در صورت وجود #}
+            {% if field.errors %}
+                <div style="color: red;">{{ field.errors }}</div>
+            {% endif %}
+        </div>
+    {% endfor %}
+            <div>
+            <button class = "submit">تایید</button>
+            </div>
+        </form>
+    </div>
+    {% else %}
+        <p style = "    font-size: 20px;
+    text-align: center;
+    margin-top: 343px;
+    color: white;">ابتدا برای گذاشتن اگهی باید لاگین کنید</p>
+    {% endif %}
+{% endblock  %}

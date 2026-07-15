@@ -3,6 +3,7 @@ from django.views.generic import TemplateView , CreateView , ListView
 from .forms import Contact_user
 from django.urls import reverse_lazy
 from .models import Contact_Page
+from account_user.models import User
 # Create your views here.
 
 class Contact_Us(CreateView):
@@ -10,12 +11,13 @@ class Contact_Us(CreateView):
     form_class = Contact_user
     success_url = reverse_lazy("contact_us")
     
+    def form_valid(self, form):
+        form.instance.user = self.request.user    
+        return super().form_valid(form)
     
-class Comments_Users_Page(ListView):
-    template_name = "component/comment.html"
-    context_object_name = "comments"
+def Page_comment(request):
+    contact = Contact_Page.objects.select_related('user').all()
     
-    def get_queryset(self):
-        return  Contact_Page.objects.all()
+    return render(request , "component/comment.html",{"comments":contact})
 
     

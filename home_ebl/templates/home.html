@@ -13,26 +13,7 @@
     {% render_partial 'home_ebl.views.component_filter_partial' %}
 
 
-        <div class = "container-form">
-        <form action="{% url "home_page" %}" method = "post" enctype = "multipart/form-data">
-            {% csrf_token %}
-    {% for field in forms %}
-        <div class="user">
-            <label>{{ field.label }}</label>
-            {# اینجا باید خود فیلد را رندر کنید تا widgetها اعمال شوند #}
-            {{ field }}
-            
-            {# نمایش پیام خطا در صورت وجود #}
-            {% if field.errors %}
-                <div style="color: red;">{{ field.errors }}</div>
-            {% endif %}
-        </div>
-    {% endfor %}
-            <div>
-            <button class = "submit">تایید</button>
-            </div>
-        </form>
-    </div>
+
 
 
 
@@ -44,18 +25,18 @@
                 <h1>{{product.title}}</h1>
                 <div class = "flex">
                 <h3>{{product.price}}</h3>
-                <a href="#">جزییات بیشتر</a>
+                <a href="{% url "prodct_detial" title=product.title %}">جزییات بیشتر</a>
                 </div>
             </div>
             {%empty%}
-            <p style = "color : white">موردی یافت نشد</p>
+            <p style = "color : white;margin-right:50%;font-size:18px">موردی یافت نشد</p>
             {% endfor %}
         </div>
     </section>
 
     <div class = "page-product">
 
-        <ul>    
+        <ul style="margin-right:43%">    
             {% if page_obj.has_previous %}
             <li><a href="?page={{page_obj.previous_page_number}}">قبلی</a></li>
             {% endif %}

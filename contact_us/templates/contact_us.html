@@ -16,6 +16,7 @@
             <h4>theehsansadeghiebl@gmail.com</h4>
         </div>
 
+        {% if request.user.is_authenticated %}
         <div class = "form">
             <form action="" method = "post">
                 {% csrf_token %}
@@ -25,10 +26,14 @@
                     {% endfor %}
                     <button class = "submit">تایید</button>
             </form>
+        {% else %}
+            <p class = "text-comment">برای وارد کردن نظر ابتدا باید لاگین کنید</p>
+        {% endif %}
+
         </div>
         </div>
     </div>
 
-    {%render_partial 'contact_us.views.Comments_Users_Page'%}
+    {%render_partial 'contact_us.views.Page_comment'%}
 
 {% endblock  %}
